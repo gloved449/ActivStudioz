@@ -1,7 +1,8 @@
 import SectionEyebrow from "./SectionEyebrow.jsx";
 
-const services = [
+export const services = [
   {
+    slug: "ai-automation",
     icon: "✳",
     index: "01 / Intelligent tools",
     title: "AI & automation",
@@ -9,6 +10,7 @@ const services = [
     proof: "OmniMind · AI Email Reminder"
   },
   {
+    slug: "digital-products",
     icon: "⌘",
     index: "02 / Digital products",
     title: "Apps & platforms",
@@ -16,6 +18,7 @@ const services = [
     proof: "ActivStudios Connect · JAVA Assistant"
   },
   {
+    slug: "security-systems",
     icon: "◉",
     index: "03 / Trust & visibility",
     title: "Security & systems",
@@ -26,13 +29,13 @@ const services = [
 
 function ServiceCard({ service }) {
   return (
-    <article className="service-card">
+    <a className="service-card" href={`#/service/${service.slug}`} aria-label={`Explore ${service.title}`}>
       <span className="service-icon" aria-hidden="true">{service.icon}</span>
       <p className="service-index">{service.index}</p>
       <h3>{service.title}</h3>
       <p>{service.description}</p>
       <span className="service-proof">{service.proof}</span>
-    </article>
+    </a>
   );
 }
 

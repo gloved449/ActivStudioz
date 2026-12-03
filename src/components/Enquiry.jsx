@@ -7,6 +7,9 @@ const interests = [
   ["AI Email Reminder", "AI Email Reminder"],
   ["OmniMind", "OmniMind"],
   ["Accenta Security", "Accenta Security"],
+  ["NexaShield", "NexaShield"],
+  ["ActivStudioz Connect", "ActivStudioz Connect"],
+  ["JAVA Assistant", "JAVA Assistant"],
   ["Other project", "Another project"],
   ["Other", "Something else"]
 ];

@@ -1,8 +1,10 @@
 import SectionEyebrow from "./SectionEyebrow.jsx";
 import ProjectVisual from "./ProjectVisual.jsx";
 
-const projects = [
+export const projects = [
   {
+    slug: "omnimind",
+    relatedService: "ai-automation",
     title: "OmniMind",
     category: "AI workspace",
     description: "A conversational AI workspace with Gemini and ChatGPT options, plus browser-based voice input and spoken replies.",
@@ -14,6 +16,8 @@ const projects = [
     visualChip: "GEMINI + OPENAI"
   },
   {
+    slug: "ai-email-reminder",
+    relatedService: "ai-automation",
     title: "AI Email Reminder",
     category: "Email automation",
     description: "Analyses authorized Gmail messages to identify meetings and tasks, then creates reminder data and HTML summaries.",
@@ -25,6 +29,8 @@ const projects = [
     visualChip: "AI EXTRACTED"
   },
   {
+    slug: "accenta-security",
+    relatedService: "security-systems",
     title: "Accenta Security",
     category: "Monitoring dashboard",
     description: "A security monitoring prototype with live status updates, an Express API and an ESP32 device bridge.",
@@ -36,6 +42,8 @@ const projects = [
     visualChip: "REALTIME PROTOTYPE"
   },
   {
+    slug: "nexashield",
+    relatedService: "security-systems",
     title: "NexaShield",
     category: "Website security",
     description: "A web security checker that reviews public-site headers, TLS and HTTPS behavior, with remediation guidance.",
@@ -47,6 +55,8 @@ const projects = [
     visualChip: "SECURITY REVIEW"
   },
   {
+    slug: "activstudioz-connect",
+    relatedService: "digital-products",
     title: "ActivStudioz Connect",
     category: "Team workspace",
     description: "A responsive team communication app exploring workspaces, channels, messaging, shared files and notifications.",
@@ -58,6 +68,8 @@ const projects = [
     visualChip: "TEAM COLLABORATION"
   },
   {
+    slug: "java-assistant",
+    relatedService: "digital-products",
     title: "JAVA Assistant",
     category: "Voice & text assistant",
     description: "A local assistant MVP with optional speech input/output, text mode and configurable voice commands.",
@@ -72,7 +84,7 @@ const projects = [
 
 function ProjectCard({ project, index }) {
   return (
-    <article className="project-card">
+    <a className="project-card" href={`#/project/${project.slug}`} aria-label={`Explore ${project.title}`}>
       <ProjectVisual project={project} />
       <div className="project-info">
         <div className="project-meta"><span>{project.category}</span><span>{String(index + 1).padStart(2, "0")}</span></div>
@@ -82,7 +94,7 @@ function ProjectCard({ project, index }) {
           {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
         </div>
       </div>
-    </article>
+    </a>
   );
 }
 
