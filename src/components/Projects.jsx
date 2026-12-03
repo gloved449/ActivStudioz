@@ -36,14 +36,14 @@ const projects = [
     visualChip: "REALTIME PROTOTYPE"
   },
   {
-    title: "Brum Security MVP",
+    title: "NexaShield",
     category: "Website security",
     description: "A web security checker that reviews public-site headers, TLS and HTTPS behavior, with remediation guidance.",
     tags: ["Flask", "TLS", "Security"],
     visual: "brum",
     visualClass: "visual-brum",
     visualLabel: "Original illustration of a website security report",
-    visualTitle: "BRUM / SITE CHECK",
+    visualTitle: "NEXASHIELD / SITE CHECK",
     visualChip: "SECURITY REVIEW"
   },
   {

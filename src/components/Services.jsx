@@ -20,7 +20,7 @@ const services = [
     index: "03 / Trust & visibility",
     title: "Security & systems",
     description: "Security monitoring concepts, website checks and connected-device status experiences.",
-    proof: "ActivStudios Security · Brum Security"
+    proof: "ActivStudios Security · NexaShield"
   }
 ];
 
