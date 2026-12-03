@@ -813,7 +813,27 @@ h2 { font-size: clamp(42px, 5vw, 60px); font-weight: 700; letter-spacing: -.08em
   .footer-bottom span:last-child { flex-basis: 100%; }
 }
 
-.hero-core { animation: hero-core-float 5.5s ease-in-out infinite; }
+.hero-core {
+  will-change: transform, box-shadow;
+  animation: hero-core-float 5.5s ease-in-out infinite, hero-core-glow 7s ease-in-out infinite;
+}
+.orbit { will-change: transform; }
+.orbit-label {
+  will-change: transform;
+  animation: orbit-label-float 6.5s ease-in-out infinite;
+}
+.label-tech { animation-delay: -1.2s; }
+.label-play { animation-delay: -3.4s; }
+.label-rouge { animation-delay: -5.1s; }
+.art-spark {
+  will-change: transform, opacity;
+  animation: orbit-spark-float 4.5s ease-in-out infinite;
+}
+.spark-two { animation-delay: -1.5s; }
+.spark-three { animation-delay: -3s; }
+.orbit::after { animation: orbit-particle-glow 2.8s ease-in-out infinite alternate; }
+.orbit-two::after { animation-delay: -1s; }
+.orbit-three::after { animation-delay: -2s; }
 .hero-core span {
   display: inline-block;
   transform-style: preserve-3d;
@@ -826,9 +846,29 @@ h2 { font-size: clamp(42px, 5vw, 60px); font-weight: 700; letter-spacing: -.08em
   50% { transform: translate(-50%, calc(-50% - 7px)); }
 }
 
+@keyframes hero-core-glow {
+  0%, 100% { box-shadow: 0 0 90px rgba(165, 220, 108, .18), inset 0 0 30px rgba(198, 239, 104, .1); }
+  50% { box-shadow: 0 0 104px rgba(165, 220, 108, .25), inset 0 0 34px rgba(198, 239, 104, .15); }
+}
+
 @keyframes hero-mark-spin {
   from { transform: perspective(700px) rotateY(0deg); }
   to { transform: perspective(700px) rotateY(360deg); }
+}
+
+@keyframes orbit-label-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes orbit-spark-float {
+  0%, 100% { transform: translateY(0) scale(.92); opacity: .65; }
+  50% { transform: translateY(-7px) scale(1.08); opacity: 1; }
+}
+
+@keyframes orbit-particle-glow {
+  from { opacity: .7; }
+  to { opacity: 1; }
 }
 
 @keyframes orbit-one-active {
@@ -844,6 +884,14 @@ h2 { font-size: clamp(42px, 5vw, 60px); font-weight: 700; letter-spacing: -.08em
 @keyframes orbit-three-active {
   from { transform: translate(-50%, -50%) rotate(59deg); }
   to { transform: translate(-50%, -50%) rotate(419deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-one, .orbit-two, .orbit-three, .orbit::after,
+  .orbit-label, .art-spark, .hero-core, .hero-core span {
+    animation: none !important;
+    will-change: auto;
+  }
 }
 
 .service-card, .project-card { display: block; height: 100%; color: inherit; }
