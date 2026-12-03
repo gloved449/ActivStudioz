@@ -159,9 +159,57 @@ h1 span, h2 span { color: var(--mint); }
   transform: translate(-50%, -50%) rotate(-28deg);
 }
 
-.orbit-one { width: 80%; height: 45%; }
-.orbit-two { width: 93%; height: 58%; transform: translate(-50%, -50%) rotate(33deg); }
-.orbit-three { width: 64%; height: 74%; transform: translate(-50%, -50%) rotate(59deg); }
+.orbit::after {
+  position: absolute;
+  top: 50%;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border: 2px solid rgba(239, 255, 230, .72);
+  border-radius: 50%;
+  background: var(--acid, #c6ef68);
+  box-shadow: 0 0 8px rgba(198, 239, 104, .95), 0 0 22px rgba(198, 239, 104, .38);
+  content: "";
+  transform: translateY(-50%);
+}
+
+.orbit-one {
+  width: 80%;
+  height: 45%;
+  animation: orbit-one-active 11s linear infinite;
+}
+
+.orbit-two {
+  width: 93%;
+  height: 58%;
+  animation: orbit-two-active 15s linear infinite reverse;
+}
+
+.orbit-three {
+  width: 64%;
+  height: 74%;
+  animation: orbit-three-active 18s linear infinite;
+}
+
+.orbit-two::after {
+  left: auto;
+  right: -4px;
+  width: 7px;
+  height: 7px;
+  border-width: 1px;
+  background: #79cfae;
+  box-shadow: 0 0 8px rgba(121, 207, 174, .9), 0 0 18px rgba(121, 207, 174, .32);
+}
+
+.orbit-three::after {
+  top: 12%;
+  left: 17%;
+  width: 6px;
+  height: 6px;
+  border-width: 1px;
+  background: #edf4d7;
+  box-shadow: 0 0 8px rgba(237, 244, 215, .78), 0 0 18px rgba(198, 239, 104, .25);
+}
 
 .hero-core {
   position: absolute;
@@ -478,6 +526,7 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .orbit-one, .orbit-two, .orbit-three { animation: none !important; }
 }
 
 /* ActivStudios visual refresh */
@@ -780,6 +829,21 @@ h2 { font-size: clamp(42px, 5vw, 60px); font-weight: 700; letter-spacing: -.08em
 @keyframes hero-mark-spin {
   from { transform: perspective(700px) rotateY(0deg); }
   to { transform: perspective(700px) rotateY(360deg); }
+}
+
+@keyframes orbit-one-active {
+  from { transform: translate(-50%, -50%) rotate(-28deg); }
+  to { transform: translate(-50%, -50%) rotate(332deg); }
+}
+
+@keyframes orbit-two-active {
+  from { transform: translate(-50%, -50%) rotate(33deg); }
+  to { transform: translate(-50%, -50%) rotate(393deg); }
+}
+
+@keyframes orbit-three-active {
+  from { transform: translate(-50%, -50%) rotate(59deg); }
+  to { transform: translate(-50%, -50%) rotate(419deg); }
 }
 
 .service-card, .project-card { display: block; height: 100%; color: inherit; }
