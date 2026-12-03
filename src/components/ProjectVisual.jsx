@@ -68,7 +68,7 @@ function ConnectPreview() {
   );
 }
 
-function JavaPreview() {
+function JekariPreview() {
   return (
     <>
       <div className="assistant-core">
@@ -78,7 +78,7 @@ function JavaPreview() {
         </div>
         <small>READY WHEN YOU ARE</small>
       </div>
-      <div className="assistant-command">“Hey Java, activate”</div>
+      <div className="assistant-command">“Hey Jekari, activate”</div>
     </>
   );
 }
@@ -89,7 +89,7 @@ const previewContent = {
   accenta: AccentaPreview,
   brum: BrumPreview,
   connect: ConnectPreview,
-  java: JavaPreview
+  java: JekariPreview
 };
 
 export default function ProjectVisual({ project }) {

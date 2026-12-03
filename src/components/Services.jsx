@@ -15,7 +15,7 @@ export const services = [
     index: "02 / Digital products",
     title: "Apps & platforms",
     description: "Responsive web applications, collaboration experiences and voice-enabled product ideas.",
-    proof: "ActivStudios Connect · JAVA Assistant"
+    proof: "ActivStudios Connect · Jekari Assistant"
   },
   {
     slug: "security-systems",

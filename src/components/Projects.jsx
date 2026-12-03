@@ -70,14 +70,14 @@ export const projects = [
   {
     slug: "java-assistant",
     relatedService: "digital-products",
-    title: "JAVA Assistant",
+    title: "Jekari Assistant",
     category: "Voice & text assistant",
     description: "A local assistant MVP with optional speech input/output, text mode and configurable voice commands.",
     tags: ["Python", "Voice", "Desktop"],
     visual: "java",
     visualClass: "visual-java",
     visualLabel: "Original illustration of a local voice and text assistant",
-    visualTitle: "JAVA / PERSONAL ASSISTANT",
+    visualTitle: "JEKARI / PERSONAL ASSISTANT",
     visualChip: "LOCAL MVP"
   }
 ];

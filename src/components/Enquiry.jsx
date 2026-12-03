@@ -9,7 +9,7 @@ const interests = [
   ["Accenta Security", "Accenta Security"],
   ["NexaShield", "NexaShield"],
   ["ActivStudioz Connect", "ActivStudioz Connect"],
-  ["JAVA Assistant", "JAVA Assistant"],
+  ["Jekari Assistant", "Jekari Assistant"],
   ["Other project", "Another project"],
   ["Other", "Something else"]
 ];
