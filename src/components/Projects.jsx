@@ -72,12 +72,12 @@ export const projects = [
     relatedService: "digital-products",
     title: "Jekari Assistant",
     category: "Voice & text assistant",
-    description: "A local assistant MVP with optional speech input/output, text mode and configurable voice commands.",
+    description: "A local assistant MVP with text interaction, optional speech input and output, and configurable voice commands.",
     tags: ["Python", "Voice", "Desktop"],
-    visual: "java",
-    visualClass: "visual-java",
-    visualLabel: "Original illustration of a local voice and text assistant",
-    visualTitle: "JEKARI / PERSONAL ASSISTANT",
+    visual: "jekari",
+    visualClass: "visual-jekari",
+    visualLabel: "Concept preview of Jekari, a local voice and text assistant",
+    visualTitle: "JEKARI / VOICE & TEXT",
     visualChip: "LOCAL MVP"
   }
 ];

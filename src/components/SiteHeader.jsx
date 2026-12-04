@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const navigation = [
+  { label: "Start here", href: "#studio-route" },
   { label: "Services", href: "#services" },
   { label: "Projects", href: "#projects" },
   { label: "About", href: "#about" },

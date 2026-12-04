@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import SiteHeader from "./components/SiteHeader.jsx";
 import Hero from "./components/Hero.jsx";
 import Services from "./components/Services.jsx";
+import StudioRoute from "./components/StudioRoute.jsx";
 import Projects from "./components/Projects.jsx";
 import About from "./components/About.jsx";
 import Enquiry from "./components/Enquiry.jsx";
@@ -39,6 +40,7 @@ export default function App() {
         <main id="main-content" tabIndex={-1}>
           <Hero />
           <Services />
+          <StudioRoute />
           <Projects />
           <About />
           <Enquiry />

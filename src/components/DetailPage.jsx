@@ -45,10 +45,10 @@ const projectDetails = {
     relatedService: "digital-products"
   },
   "java-assistant": {
-    summary: "A local voice and text assistant MVP with optional speech input, spoken output and configurable voice commands.",
-    howItWorks: ["Choose text interaction or enable available speech features.", "Give the assistant a typed or spoken command.", "Review the response as text or listen to spoken output."],
-    benefits: ["Explores voice interaction without requiring it for every task.", "Supports a configurable, hands-on assistant experience.", "Keeps text available as an accessible alternative."],
-    example: "A user can try a voice command when hands-free interaction is useful, then switch to text for a quieter environment.",
+    summary: "Jekari is a local assistant MVP that pairs text interaction with optional speech input and spoken replies. Its configurable voice commands let the experience adapt to different tasks.",
+    howItWorks: ["Use text mode or enable speech input when it is available.", "Give Jekari a typed or spoken command.", "Read the response or use optional spoken playback."],
+    benefits: ["Keeps text interaction available alongside voice features.", "Lets users configure commands around their preferred workflow.", "Supports hands-free use when speech input is enabled."],
+    example: "Use a spoken command when hands-free interaction is useful, then switch to text in a quiet or shared space.",
     status: "Local MVP",
     relatedService: "digital-products"
   }

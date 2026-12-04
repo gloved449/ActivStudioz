@@ -89,7 +89,7 @@ const previewContent = {
   accenta: AccentaPreview,
   brum: BrumPreview,
   connect: ConnectPreview,
-  java: JekariPreview
+  jekari: JekariPreview
 };
 
 export default function ProjectVisual({ project }) {
