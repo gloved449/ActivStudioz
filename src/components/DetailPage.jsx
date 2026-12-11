@@ -81,7 +81,11 @@ const serviceDetails = {
 function DetailServiceVisual({ service }) {
   return (
     <div className="detail-service-visual" aria-label={`${service.title} workflow preview`}>
-      <span className="detail-service-icon" aria-hidden="true">{service.icon}</span>
+      <span className="detail-service-icon" aria-hidden="true">
+        {service.iconSrc
+          ? <img src={service.iconSrc} alt="" />
+          : service.icon}
+      </span>
       <div className="detail-flow">
         {["Understand", "Build", "Improve"].map((step, index) => (
           <div className="detail-flow-step" key={step}>

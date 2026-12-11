@@ -4,6 +4,7 @@ export const services = [
   {
     slug: "ai-automation",
     icon: "✳",
+    iconSrc: "/ai-automation-icon.png",
     index: "01 / Intelligent tools",
     title: "AI & automation",
     description: "Conversational AI, model-powered workflows and practical automation for everyday tasks.",
@@ -12,6 +13,7 @@ export const services = [
   {
     slug: "digital-products",
     icon: "⌘",
+    iconSrc: "/apps-platforms-icon.png",
     index: "02 / Digital products",
     title: "Apps & platforms",
     description: "Responsive web applications, collaboration experiences and voice-enabled product ideas.",
@@ -20,6 +22,7 @@ export const services = [
   {
     slug: "security-systems",
     icon: "◉",
+    iconSrc: "/security-systems-icon.png",
     index: "03 / Trust & visibility",
     title: "Security & systems",
     description: "Security monitoring concepts, website checks and connected-device status experiences.",
@@ -30,7 +33,11 @@ export const services = [
 function ServiceCard({ service }) {
   return (
     <a className="service-card" href={`#/service/${service.slug}`} aria-label={`Explore ${service.title}`}>
-      <span className="service-icon" aria-hidden="true">{service.icon}</span>
+      <span className="service-icon" aria-hidden="true">
+        {service.iconSrc
+          ? <img src={service.iconSrc} alt="" />
+          : service.icon}
+      </span>
       <p className="service-index">{service.index}</p>
       <h3>{service.title}</h3>
       <p>{service.description}</p>
